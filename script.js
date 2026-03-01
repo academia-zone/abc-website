@@ -299,19 +299,14 @@ document.addEventListener('DOMContentLoaded', () => {
                 // To revert to original language, clear the Google Translate cookies and reload
                 document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
                 document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=" + location.hostname;
-                window.location.reload();
-                return;
+            } else {
+                // Set cookie for new language
+                document.cookie = `googtrans=/en/${val}; path=/;`;
+                document.cookie = `googtrans=/en/${val}; path=/; domain=${location.hostname};`;
             }
 
-            const googleSelect = document.querySelector('.goog-te-combo');
-            if (googleSelect) {
-                // Dispatch event so Google Translate catches the change
-                googleSelect.value = val;
-                googleSelect.dispatchEvent(new Event('change', { bubbles: true }));
-            }
-
-            // Set cookie as backup for persistence
-            document.cookie = `googtrans=/en/${val}; path=/;`;
+            // Reload page to apply translation reliably
+            window.location.reload();
         });
     }
 });

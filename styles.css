@@ -276,8 +276,9 @@ ul {
 .hero-overlay {
     position: absolute;
     inset: 0;
-    background: rgba(255, 255, 255, 0.2);
-    /* Very minimal overlay to preserve maximum image quality */
+    background: rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
     z-index: 2;
 }
 
