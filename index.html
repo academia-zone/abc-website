@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="BeVance Designer - Premium Digital Marketing and Web Development Services">
+    <title>BeVance Designer | Premium Marketing Solutions</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">BeVance<span class="accent">Designer</span></a>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li style="display: flex; align-items: center; justify-content: center;">
+                    <div class="custom-lang-selector" style="margin-left: 15px; display: inline-block;">
+                        <div id="google_translate_element" style="display: none;"></div>
+                        <select id="lang-switch" class="lang-dropdown">
+                            <option value="en">English</option>
+                            <option value="ur">اردو (Urdu)</option>
+                            <option value="ar">العربية (Arabic)</option>
+                        </select>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- 2. Hero Section -->
+    <section id="home" class="hero section">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content-wrapper">
+                <div class="hero-content reveal-activate">
+                    <!-- Typing Effect Container -->
+                    <h1 class="hero-title"><span id="typing-text"></span></h1>
+                    <p class="hero-description">
+                        Elevate your digital presence with strategic marketing, cutting-edge technology, and data-driven
+                        insights tailored for modern brands seeking to dominate their industry.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Get Started</a>
+                        <a href="#services" class="btn btn-secondary">Our Services</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Who <span class="accent">We Are</span></h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal fade-left">
+                    <h3>Professional Agency Driving Real Results</h3>
+                    <p>At BeVance Designer, we blend creativity with analytical precision to deliver exceptional
+                        digital experiences. We partner with ambitious brands to navigate the complexities of the
+                        digital landscape, turning innovative ideas into sustainable growth.</p>
+                    <div class="mission-vision">
+                        <div class="mv-box">
+                            <i class="fas fa-bullseye accent"></i>
+                            <h4>Our Mission</h4>
+                            <p>To empower businesses with scalable digital strategies.</p>
+                        </div>
+                        <div class="mv-box">
+                            <i class="fas fa-eye accent"></i>
+                            <h4>Our Vision</h4>
+                            <p>To be the global standard in innovative web solutions.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-features reveal fade-right">
+                    <div class="feature-card glass-card">
+                        <div class="icon-wrapper"><i class="fas fa-lightbulb"></i></div>
+                        <h4>Creativity</h4>
+                        <p>Award-winning designs that captivate and convert.</p>
+                    </div>
+                    <div class="feature-card glass-card">
+                        <div class="icon-wrapper"><i class="fas fa-chess-knight"></i></div>
+                        <h4>Strategy</h4>
+                        <p>Data-backed approaches tailored to your specific goals.</p>
+                    </div>
+                    <div class="feature-card glass-card">
+                        <div class="icon-wrapper"><i class="fas fa-chart-line"></i></div>
+                        <h4>Growth</h4>
+                        <p>Proven methodologies that accelerate your business expansion.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Services Section -->
+    <section id="services" class="services section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Our <span class="accent">Expertise</span></h2>
+                <div class="divider"></div>
+                <p class="section-subtitle">Comprehensive solutions designed to elevate your brand.</p>
+            </div>
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card glass-card reveal">
+                    <div class="service-icon"><i class="fas fa-search-chart"></i></div>
+                    <h3>SEO Optimization</h3>
+                    <p>Dominate search rankings with our advanced, data-driven SEO strategies that drive highly targeted
+                        organic traffic.</p>
+                    <div class="service-tags">
+                        <span class="tag">Audits</span><span class="tag">Backlinks</span><span
+                            class="tag">On-Page</span>
+                    </div>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card glass-card reveal" style="transition-delay: 100ms;">
+                    <div class="service-icon"><i class="fas fa-comment-dots"></i></div>
+                    <h3>Social Media Marketing</h3>
+                    <p>Build an authentic brand voice and engage with your audience across all major social platforms.
+                    </p>
+                    <div class="service-tags">
+                        <span class="tag">Campaigns</span><span class="tag">Community</span><span class="tag">Ads</span>
+                    </div>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card glass-card reveal" style="transition-delay: 200ms;">
+                    <div class="service-icon"><i class="fas fa-file-signature"></i></div>
+                    <h3>Content Marketing</h3>
+                    <p>Compelling, high-quality content that educates, inspires, and converts your visitors into loyal
+                        customers.</p>
+                    <div class="service-tags">
+                        <span class="tag">Copywriting</span><span class="tag">Blogs</span><span class="tag">Video</span>
+                    </div>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card glass-card reveal" style="transition-delay: 300ms;">
+                    <div class="service-icon"><i class="fas fa-code"></i></div>
+                    <h3>Web Development</h3>
+                    <p>Custom, scalable, and blazingly fast websites engineered for optimal performance and conversion.
+                    </p>
+                    <div class="service-tags">
+                        <span class="tag">UI/UX</span><span class="tag">Frontend</span><span class="tag">Backend</span>
+                    </div>
+                </div>
+                <!-- Service 5 -->
+                <div class="service-card glass-card reveal" style="transition-delay: 400ms;">
+                    <div class="service-icon"><i class="fas fa-palette"></i></div>
+                    <h3>Graphic Designing</h3>
+                    <p>Visually stunning designs, branding, and marketing collateral that capture your brand's unique
+                        identity.</p>
+                    <div class="service-tags">
+                        <span class="tag">Logos</span><span class="tag">Branding</span><span
+                            class="tag">Illustrations</span>
+                    </div>
+                </div>
+                <!-- Service 6 -->
+                <div class="service-card glass-card reveal" style="transition-delay: 500ms;">
+                    <div class="service-icon"><i class="fas fa-video"></i></div>
+                    <h3>Video Animation</h3>
+                    <p>Engaging motion graphics and video animations that tell your story and captivate your audience.
+                    </p>
+                    <div class="service-tags">
+                        <span class="tag">2D/3D</span><span class="tag">Motion</span><span class="tag">Explainers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Portfolio Section -->
+    <section id="portfolio" class="portfolio section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Featured <span class="accent">Work</span></h2>
+                <div class="divider"></div>
+            </div>
+            <div class="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="portfolio-item reveal"
+                    data-desc="This premium 3D Product Animation was tailored to showcase a high-end product's features engagingly, driving substantial user retention."
+                    data-features="Full 3D Modeling, fluid motion graphics, multi-language VO (English/Urdu)">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800"
+                        alt="3D Product Animation">
+                    <div class="portfolio-overlay">
+                        <h3>Product Explainers</h3>
+                        <p>Video Animation</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">3D Motion</span>
+                            <span class="tech-tag">English/Urdu VO</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="portfolio-item reveal" style="transition-delay: 100ms;"
+                    data-desc="A highly successful social media branding campaign targeted for Eid festivities, generating over 1M impressions across channels."
+                    data-features="Custom typography, culturally relevant visual accents, strategic hashtag placement">
+                    <img src="https://images.unsplash.com/photo-1505330622279-bf7d7fc918f4?auto=format&fit=crop&q=80&w=800"
+                        alt="Social Media Branding">
+                    <div class="portfolio-overlay">
+                        <h3>Eid Marketing Campaign</h3>
+                        <p>Graphic Design</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Social Media</span>
+                            <span class="tech-tag">Arabic/Urdu</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="portfolio-item reveal" style="transition-delay: 200ms;"
+                    data-desc="We helped a local enterprise dominate the search engine rankings using advanced technical SEO and comprehensive backlink strategies."
+                    data-features="On-page SEO setup, 300% increased organic traffic, technical Google index optimization">
+                    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&q=80&w=800"
+                        alt="SEO Dashboard Reporting">
+                    <div class="portfolio-overlay">
+                        <h3>Local SEO Ranking</h3>
+                        <p>SEO Optimization</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Analytics</span>
+                            <span class="tech-tag">English</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="portfolio-item reveal"
+                    data-desc="Complete brand identity suite for a luxury Halal food chain, designed to evoke premium quality combined with a rich cultural heritage."
+                    data-features="Comprehensive brand book, scalable logo design, authentic packaging assets">
+                    <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&q=80&w=800"
+                        alt="Brand Identity Rules">
+                    <div class="portfolio-overlay">
+                        <h3>Halal Food Branding</h3>
+                        <p>Graphic Design</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Brand Book</span>
+                            <span class="tech-tag">English/Arabic</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                <div class="portfolio-item reveal" style="transition-delay: 100ms;"
+                    data-desc="A robust, multi-currency e-commerce solution built with cutting-edge stack to handle thousands of concurrent users securely."
+                    data-features="Seamless React/Node architecture, integrated payment gateways, high performance loading">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=800"
+                        alt="E-commerce Web Development">
+                    <div class="portfolio-overlay">
+                        <h3>E-commerce Development</h3>
+                        <p>Web Development</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">React/Node</span>
+                            <span class="tech-tag">Multi-Currency</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 6 -->
+                <div class="portfolio-item reveal" style="transition-delay: 200ms;"
+                    data-desc="A beautifully crafted, user-centric FinTech mobile application that makes banking simple and extremely fast."
+                    data-features="Intuitive user onboarding, clean dashboard interface, secure data display UI">
+                    <img src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&q=80&w=800"
+                        alt="Mobile App Development">
+                    <div class="portfolio-overlay">
+                        <h3>FinTech UI/UX</h3>
+                        <p>Web Development</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Figma</span>
+                            <span class="tech-tag">Next.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Client <span class="accent">Feedback</span></h2>
+                <div class="divider"></div>
+            </div>
+            <div class="testimonials-slider reveal">
+                <div class="testimonial-card glass-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="quote">"BeVance Designer completely transformed our online presence. Our organic
+                        traffic increased rapidly within just six months."</p>
+                    <div class="client-info">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=150"
+                            alt="Zainab Tariq" class="client-img">
+                        <div class="client-details">
+                            <h4>Zainab Tariq</h4>
+                            <span>Marketing Head, TechPak</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card glass-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="quote">"Their web development team built a lightning-fast platform that dramatically
+                        improved our user retention and conversion rates."</p>
+                    <div class="client-info">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=150"
+                            alt="Ali Raza" class="client-img">
+                        <div class="client-details">
+                            <h4>Ali Raza</h4>
+                            <span>Founder, Storeify PK</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card glass-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="quote">"The branding and social media poster designs they made gave us the professional
+                        edge we desperately needed to stand out."</p>
+                    <div class="client-info">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=150"
+                            alt="Ayesha Malik" class="client-img">
+                        <div class="client-details">
+                            <h4>Ayesha Malik</h4>
+                            <span>Director, Nexus Solutions</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card glass-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="quote">"Working with them felt like an extension of our own team. Professional,
+                        responsive, and incredibly talented!"</p>
+                    <div class="client-info">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=150"
+                            alt="Usman Ahmed" class="client-img">
+                        <div class="client-details">
+                            <h4>Usman Ahmed</h4>
+                            <span>CEO, Logistics Hub</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card glass-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="quote">"Absolutely stunning work on our UI/UX redesign. Customer feedback has been
+                        overwhelmingly positive since launch."</p>
+                    <div class="client-info">
+                        <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&q=80&w=150"
+                            alt="Fatima Qureshi" class="client-img">
+                        <div class="client-details">
+                            <h4>Fatima Qureshi</h4>
+                            <span>VP of Product, FinStream</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="write-review-container reveal glass-card"
+                style="text-align: center; margin-top: 50px; padding: 30px; border-radius: 12px;">
+                <h3 style="margin-bottom: 20px;">Submit Your Review</h3>
+                <form id="review-form"
+                    style="max-width: 500px; margin: 0 auto; display: flex; flex-direction: column; gap: 15px;">
+                    <input type="text" id="review-name" placeholder="Your Name" required
+                        style="padding: 10px; border-radius: 5px; border: 1px solid var(--glass-border);">
+                    <input type="text" id="review-role" placeholder="Your Role / Company" required
+                        style="padding: 10px; border-radius: 5px; border: 1px solid var(--glass-border);">
+                    <div class="star-rating"
+                        style="display: flex; justify-content: center; gap: 5px; cursor: pointer; color: var(--accent-blue); font-size: 1.5rem;">
+                        <i class="fas fa-star" data-val="1"></i>
+                        <i class="fas fa-star" data-val="2"></i>
+                        <i class="fas fa-star" data-val="3"></i>
+                        <i class="fas fa-star" data-val="4"></i>
+                        <i class="fas fa-star" data-val="5"></i>
+                    </div>
+                    <input type="hidden" id="review-stars" value="5">
+                    <textarea id="review-text" rows="3" placeholder="Write your feedback..." required
+                        style="padding: 10px; border-radius: 5px; border: 1px solid var(--glass-border);"></textarea>
+                    <button type="submit" class="btn btn-primary" style="align-self: center;">Post Review</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+                <div class="divider"></div>
+                <p class="section-subtitle">Ready to accelerate your growth? Let's discuss your project.</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info reveal fade-left">
+                    <div class="info-item">
+                        <div class="icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Our Location</h4>
+                            <p>120 Innovation Drive, Tech District, NY 10012</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>amnarajabali512@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="icon-box" style="color: #25D366; background: rgba(37, 211, 102, 0.1);"><i
+                                class="fab fa-whatsapp"></i></div>
+                        <div>
+                            <h4>WhatsApp Us</h4>
+                            <p><a href="https://wa.me/923363489741" target="_blank"
+                                    style="color: var(--text-muted); font-weight: 500;">+92 336 3489741</a></p>
+                        </div>
+                    </div>
+
+                    <!-- Map Placeholder -->
+                    <div class="map-placeholder">
+                        <div class="map-overlay">
+                            <i class="fas fa-map"></i>
+                            <span>Interactive Map Loading...</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container glass-card reveal fade-right">
+                    <form id="contact-form" class="contact-form">
+                        <div class="input-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="input-group">
+                            <select id="service-type" required>
+                                <option value="" disabled selected>What do you want us to create?</option>
+                                <option value="Website Development">Website Development</option>
+                                <option value="Social Media Poster / Banner">Social Media Poster / Banner</option>
+                                <option value="Logo & Branding">Logo & Branding</option>
+                                <option value="Video Animation">Video Animation</option>
+                                <option value="SEO & Marketing">SEO & Marketing</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <textarea id="message" rows="5"
+                                placeholder="Share your project details or questions here..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">Send Message <i
+                                class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Modal -->
+    <div id="portfolio-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal"><i class="fas fa-times"></i></span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modal-img" src="" alt="Project Image">
+                </div>
+                <div class="modal-info">
+                    <p id="modal-category" class="accent-text"></p>
+                    <h2 id="modal-title">Project Title</h2>
+                    <p id="modal-desc">This premium project was tailored to specific client needs, driving substantial
+                        engagement and growth. We utilize cutting-edge techniques to ensure the best digital experience.
+                    </p>
+                    <div class="modal-features">
+                        <ul id="modal-features-list">
+                            <li><i class="fas fa-check"></i> High Conversion Rate</li>
+                            <li><i class="fas fa-check"></i> Modern UI/UX Design</li>
+                            <li><i class="fas fa-check"></i> Fully Responsive & Fast</li>
+                        </ul>
+                    </div>
+                    <a href="#contact" class="btn btn-primary" id="modal-order-btn"
+                        onclick="document.getElementById('portfolio-modal').classList.remove('active'); document.body.style.overflow = '';">Order
+                        Similar Project</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 8. Footer -->
+    <footer class="footer reveal">
+        <div class="container footer-container">
+            <!-- Col 1: Brand -->
+            <div class="footer-col brand-col">
+                <a href="#home" class="logo">BeVance<span class="accent">Designer</span></a>
+                <p class="footer-desc">A premium digital agency dedicated to elevating brands through cutting-edge
+                    design, strategic marketing, and technical excellence.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <!-- Col 2: Quick Links -->
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 3: Services -->
+            <div class="footer-col">
+                <h4>Our Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#services">SEO Optimization</a></li>
+                    <li><a href="#services">Social Media Marketing</a></li>
+                    <li><a href="#services">Content Marketing</a></li>
+                    <li><a href="#services">Web Development</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 4: Newsletter -->
+            <div class="footer-col contact-col">
+                <h4>Stay Updated</h4>
+                <p>Subscribe to our newsletter for the latest digital trends and insights.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+                    <input type="email" class="newsletter-input" placeholder="Your email address" required>
+                    <button type="submit" class="newsletter-btn"><i class="fas fa-paper-plane"></i></button>
+                </form>
+                <div class="award-badges" style="margin-top: 25px; display: flex; gap: 15px;">
+                    <abbr title="Award Winning Design"><i class="fas fa-award"
+                            style="font-size: 2.5rem; color: var(--accent-purple);"></i></abbr>
+                    <abbr title="Top Agency 2026"><i class="fas fa-medal"
+                            style="font-size: 2.5rem; color: var(--accent-blue);"></i></abbr>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 BeVance Designer. All Rights Reserved. Designed with <i class="fas fa-heart accent"></i>
+                for excellence.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({ pageLanguage: 'en', includedLanguages: 'en,ur,ar', layout: google.translate.TranslateElement.InlineLayout.SIMPLE, autoDisplay: false }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript"
+        src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
